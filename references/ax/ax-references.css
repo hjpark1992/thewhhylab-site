@@ -106,3 +106,8 @@ body[data-page="ax-case"] { background:var(--bg-soft); }.ax-case-hero { padding:
   .ax-case-card .ax-case-image-copy { width:64%; max-width:none; }
   .ax-case-card .ax-case-character { width:36%; right:-1%; bottom:0; }
 }
+
+.ax-case-card:nth-child(5) .ax-case-character { right:-16%; bottom:0; width:74%; margin-bottom:-19%; }
+@media (max-width:760px) {
+  .ax-case-card:nth-child(5) h3 { font-size:clamp(16px,4.65vw,21px); }
+}
