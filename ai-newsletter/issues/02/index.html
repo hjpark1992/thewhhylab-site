@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AX를 교육하는 회사는 AI와 어떻게 일할까요? 더와이랩이 직접 만든 Daily AI와 AI 협업 이야기를 소개합니다.">
+  <link rel="canonical" href="https://www.thewhhylab.com/ai-newsletter/issues/02/">
+  <title>🎁 AX를 교육하는 회사는 AI와 어떻게 일할까요? | 더와이랩 AI 뉴스레터 2호</title>
+  <style>
+    .newsletter-02 {
+      --ink:#0a0b0d;
+      --text:#526071;
+      --teal:#087f83;
+      --blue:#1c4ed8;
+      --teal-soft:#eaf4f5;
+      --blue-soft:#f3f7ff;
+      --line:#d6e3f7;
+      display:flow-root;
+      background:#f2f6f8;
+      color:var(--ink);
+      font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",Arial,sans-serif;
+      word-break:keep-all;
+      overflow-wrap:anywhere;
+    }
+    .newsletter-02, .newsletter-02 * { box-sizing:border-box; }
+    .newsletter-02 .issue { width:min(calc(100% - 32px),680px); margin:32px auto; background:#fff; }
+    .newsletter-02 .quick-nav { padding:28px 4%; border:1px solid var(--line); background:var(--blue-soft); }
+    .newsletter-02 .quick-nav-title { margin:0 0 16px; color:#13233d; font-size:1rem; font-weight:800; }
+    .newsletter-02 .quick-nav-title::before {
+      display:inline-block;
+      width:8px;
+      height:8px;
+      margin:0 10px 2px 0;
+      border-radius:50%;
+      background:#56c7bc;
+      content:"";
+    }
+    .newsletter-02 .quick-nav-list {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:8px;
+      margin:0;
+      padding:0;
+      list-style:none;
+    }
+    .newsletter-02 .quick-nav a {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      height:100%;
+      min-height:48px;
+      padding:8px;
+      border:1px solid #b9cef4;
+      border-radius:10px;
+      background:#fff;
+      color:#1e4ca6;
+      font-size:.875rem;
+      font-weight:800;
+      line-height:1.35;
+      text-align:center;
+      text-decoration:none;
+    }
+    .newsletter-02 .quick-nav a:hover { background:var(--teal-soft); color:#075f62; }
+    .newsletter-02 a:focus-visible { outline:2px solid var(--blue); outline-offset:3px; }
+    .newsletter-02 .brand { display:block; width:187px; max-width:94%; height:auto; margin:28px auto 22px; }
+    .newsletter-02 .issue-heading {
+      margin:0 3% 18px;
+      font-size:clamp(1.625rem,5vw,1.875rem);
+      line-height:1.42;
+      letter-spacing:-.025em;
+    }
+    .newsletter-02 .hero { display:block; margin:0 3% 22px; }
+    .newsletter-02 .hero img { display:block; width:100%; height:auto; }
+    .newsletter-02 .opening { padding:0 3% 28px; }
+    .newsletter-02 .opening p { margin:0 0 15px; color:var(--text); font-size:.9375rem; line-height:1.85; }
+    .newsletter-02 .opening p:first-child { color:var(--ink); font-weight:700; }
+    .newsletter-02 .opening p:last-child { margin-bottom:0; }
+    .newsletter-02 .content-list { display:grid; grid-auto-rows:1fr; gap:14px; padding:0 3% 28px; }
+    .newsletter-02 .feature { display:flex; flex-direction:column; padding:24px 4%; }
+    .newsletter-02 .feature--daily { background:var(--teal-soft); --accent:#07696c; }
+    .newsletter-02 .feature--meeting { background:var(--blue-soft); --accent:var(--blue); }
+    .newsletter-02 .feature-label { margin:0 0 12px; color:var(--accent); font-size:.8125rem; font-weight:800; }
+    .newsletter-02 .episode-badge {
+      display:inline-block;
+      margin-left:4px;
+      padding:2px 8px;
+      border-radius:12px;
+      background:#dceefe;
+      font-size:.75rem;
+      white-space:nowrap;
+    }
+    .newsletter-02 h2 { margin:0 0 16px; font-size:1.25rem; line-height:1.5; }
+    .newsletter-02 .feature-inner {
+      display:grid;
+      flex:1;
+      grid-template-columns:minmax(0,38%) minmax(0,1fr);
+      align-items:stretch;
+      gap:16px;
+    }
+    .newsletter-02 .feature-inner img {
+      display:block;
+      align-self:center;
+      width:100%;
+      height:auto;
+      aspect-ratio:8 / 5;
+      object-fit:contain;
+      background:#ffffff8c;
+    }
+    .newsletter-02 .feature-text { display:flex; flex-direction:column; align-items:flex-start; }
+    .newsletter-02 .feature-copy { margin:0; color:var(--text); font-size:.9375rem; line-height:1.8; }
+    .newsletter-02 .feature-links { display:grid; gap:5px; margin-top:auto; padding-top:12px; }
+    .newsletter-02 .feature-link { color:var(--accent); font-weight:800; text-underline-offset:3px; }
+    @media (max-width:620px) {
+      .newsletter-02 .issue { width:100%; margin:0; }
+      .newsletter-02 .quick-nav, .newsletter-02 .opening { padding-inline:18px; }
+      .newsletter-02 .issue-heading { margin-inline:18px; }
+      .newsletter-02 .hero { margin-inline:0; }
+      .newsletter-02 .content-list { gap:12px; padding:0 0 20px; }
+      .newsletter-02 .feature { padding:23px 18px; }
+      .newsletter-02 .feature-inner { grid-template-columns:minmax(0,1fr); grid-template-rows:auto 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="newsletter-02">
+    <div class="issue">
+      <nav class="quick-nav" aria-label="2호 콘텐츠 바로가기">
+        <p class="quick-nav-title">2호 콘텐츠 바로가기</p>
+        <ul class="quick-nav-list">
+          <li><a href="https://daily.thewhhylab.ai.kr/story/" target="_blank" rel="noopener">Daily AI 만든 이야기</a></li>
+          <li><a href="https://daily.thewhhylab.ai.kr/" target="_blank" rel="noopener">Daily AI 체험하기</a></li>
+          <li><a href="https://www.thewhhylab.com/ai-newsletter/ax/ep01/" target="_blank" rel="noopener">AI와 회의하는 더와이랩</a></li>
+        </ul>
+      </nav>
+      <img class="brand" src="img/logo-blue.png" width="1000" height="250" alt="THE WHHY LAB 더와이랩">
+      <h1 class="issue-heading">🎁 AX를 교육하는 회사는 <br>AI와 어떻게 일할까요?</h1>
+      <a class="hero" href="https://daily.thewhhylab.ai.kr/" target="_blank" rel="noopener" aria-label="Daily AI 체험하기">
+        <img src="img/daily-ai-demo.gif" width="1200" height="800" alt="Daily AI 뉴스레터 데모 GIF">
+      </a>
+      <section class="opening" aria-label="인사말">
+        <p>안녕하세요. 더와이랩입니다.</p>
+        <p>AI를 활용하는 것과 AI를 중심으로 일하는 방식을 바꾸는 것은 다릅니다. 더와이랩은 고객의 AX 전환을 돕는 동시에, 저희 스스로도 AI와 함께 일하는 방식을 매일 실험하고 있습니다.</p>
+        <p>AX를 교육하는 회사는 AI와 어떻게 일할까요? 이번에는 저희가 스스로에게 던진 두 가지 질문과, 직접 만들어 보며 찾은 답을 전해드립니다.</p>
+      </section>
+      <section class="content-list" aria-label="2호 콘텐츠">
+        <article class="feature feature--daily">
+          <p class="feature-label">DAILY AI · 지속 가능한 AI 학습</p>
+          <h2>더와이랩은 AI를 배우는 방식부터 바꿨습니다</h2>
+          <div class="feature-inner">
+            <img src="img/daily-ai-screen.png" width="813" height="707" loading="lazy" alt="Daily AI 학습 서비스 화면">
+            <div class="feature-text">
+              <p class="feature-copy">AX 교육을 하는 더와이랩에게도, 바쁜 일과 속에서 AI를 꾸준히 학습하는 일은 쉽지않았습니다. 그래서 재미있게, 꾸준히 AI를 익힐 수 있도록 하루 3분 퀴즈 Daily AI를 직접 만들었습니다. 만들기까지의 고민과 시행착오를 정리했습니다.</p>
+              <div class="feature-links">
+                <a class="feature-link" href="https://daily.thewhhylab.ai.kr/story/" target="_blank" rel="noopener">만든 이야기 보러가기 →</a>
+                <a class="feature-link" href="https://daily.thewhhylab.ai.kr/" target="_blank" rel="noopener">체험하기 →</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="feature feature--meeting">
+          <p class="feature-label">AX하는 더와이랩 <span class="episode-badge">EP.01</span></p>
+          <h2>더와이랩에서는 AI도 회의를 준비합니다.</h2>
+          <div class="feature-inner">
+            <img src="img/ai-meeting-demo.gif" width="960" height="540" loading="lazy" alt="AX하는 더와이랩: AI 회의 데모 GIF">
+            <div class="feature-text">
+              <p class="feature-copy">여기저기 흩어진 회의록과 참석자의 기억에 의존하던 업무 방식을 바꾸기 위해 AI를 새로운 회의 멤버로 참여시켰습니다. 이제 AI는 회의를 준비하고, 미팅 퍼실리테이터 역할을 수행합니다. 나아가 회의에서 얻은 경험과 노하우를 조직의 지능으로 축적합니다.</p>
+              <div class="feature-links">
+                <a class="feature-link" href="https://www.thewhhylab.com/ai-newsletter/ax/ep01/" target="_blank" rel="noopener">더와이랩이 일하는 법 알아보기 →</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
