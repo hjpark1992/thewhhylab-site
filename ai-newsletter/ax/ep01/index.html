@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>더와이랩에서는 AI도 회의를 준비합니다. | AX하는 더와이랩 [EP.01]</title>
+  <meta name="description" content="AI와 함께 회의하고, 그 경험을 조직의 지능으로 쌓아가는 더와이랩의 이야기를 소개합니다.">
+  <link rel="canonical" href="https://www.thewhhylab.com/ai-newsletter/ax/ep01/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AX하는 더와이랩 [EP.01] | 더와이랩에서는 AI도 회의를 준비합니다.">
+  <meta property="og:description" content="AI와 함께 회의하고, 그 경험을 조직의 지능으로 쌓아가는 더와이랩의 이야기를 소개합니다.">
+  <meta property="og:url" content="https://www.thewhhylab.com/ai-newsletter/ax/ep01/">
+  <meta property="og:site_name" content="THE WHHY LAB">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AX하는 더와이랩 [EP.01] | 더와이랩에서는 AI도 회의를 준비합니다.">
+  <meta name="twitter:description" content="AI와 함께 회의하고, 그 경험을 조직의 지능으로 쌓아가는 더와이랩의 이야기를 소개합니다.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin/>
+<link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" onload="this.onload=null;this.rel='stylesheet'"/>
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"/></noscript>
+<link rel="stylesheet" href="../../../shared/css/site.css"/>
+  <style>
+    .nl-content { display:flow-root; padding-top:var(--nav-h); }
+    .nl-content [id] { scroll-margin-top:calc(var(--nav-h) + 16px); }
+    .whhy-ep01 {
+      --ep-ink: var(--ink, #0a0b0d);
+      --ep-body: var(--ink-2, #2a2c33);
+      --ep-muted: #536174;
+      --ep-line: #e0e8f2;
+      --ep-blue: var(--brand-2, #1c4ed8);
+      --ep-pale: #f3f7ff;
+      --ep-offset: calc(var(--nav-h, 64px) + 24px);
+      width: min(100%, 1160px);
+      margin-inline: auto;
+      padding: clamp(35px, 6vw, 88px) clamp(16px, 4vw, 48px);
+      color: var(--ep-ink);
+      font-family: var(--f-display, Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif);
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    .whhy-ep01, .whhy-ep01 * { box-sizing: border-box; }
+    .whhy-ep01 a:focus-visible, .whhy-ep01 summary:focus-visible {
+      outline: 2px solid var(--ep-blue);
+      outline-offset: 3px;
+    }
+    .whhy-ep01 .ep-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 760px) minmax(180px, 220px);
+      column-gap: clamp(32px, 6vw, 72px);
+      align-items: start;
+    }
+    .whhy-ep01 .ep-lead { grid-column: 1; grid-row: 1; }
+    .whhy-ep01 .ep-content { grid-column: 1; grid-row: 2; min-width: 0; }
+    .whhy-ep01 .ep-series {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 12px;
+      margin: 0;
+      color: var(--ep-blue);
+      font-size: .9375rem;
+      font-weight: 750;
+    }
+    .whhy-ep01 .episode-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: .25em .65em;
+      border: 1px solid #b9cef4;
+      border-radius: 999px;
+      background: #fff;
+      color: var(--ep-blue);
+      font-size: .875rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: .025em;
+      white-space: nowrap;
+    }
+    .whhy-ep01 h1 {
+      margin: 16px 0 18px;
+      font-size: clamp(2.45rem, 4.15vw, 3rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -.052em;
+    }
+    .whhy-ep01 h1 span { display: block; color: var(--ep-blue); }
+    .whhy-ep01 .ep-intro {
+      margin: 26px 0 24px;
+      padding-left: 16px;
+      border-left: 3px solid var(--ep-blue);
+      color: var(--ep-body);
+      font-size: 1.125rem;
+      line-height: 1.75;
+    }
+    .whhy-ep01 .ep-demo, .whhy-ep01 .ep-section { scroll-margin-top: var(--ep-offset); }
+    .whhy-ep01 .ep-demo { margin: 0; }
+    .whhy-ep01 .ep-demo video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      border-radius: 16px;
+      background: #0a0b0d;
+    }
+    .whhy-ep01 .ep-demo video:focus-visible { outline: 2px solid var(--ep-blue); outline-offset: 3px; }
+    .whhy-ep01 figcaption { margin-top: 10px; color: var(--ep-muted); font-size: .875rem; line-height: 1.6; }
+    .whhy-ep01 .ep-sidebar {
+      position: sticky;
+      top: var(--ep-offset);
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      border-top: 1px solid var(--ep-line);
+      padding-top: 16px;
+    }
+    .whhy-ep01 .ep-toc-heading, .whhy-ep01 summary { margin: 0; font-size: 1rem; font-weight: 750; }
+    .whhy-ep01 summary { display: none; cursor: pointer; }
+    .whhy-ep01 .ep-toc { margin-block: 10px 16px; }
+    .whhy-ep01 .ep-toc ol { margin: 0; padding: 0; list-style: none; }
+    .whhy-ep01 .ep-toc a {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      padding: 10px 12px;
+      border-left: 2px solid var(--ep-line);
+      color: var(--ep-muted);
+      font-size: .9375rem;
+      line-height: 1.4;
+      text-decoration: none;
+    }
+    .whhy-ep01 .ep-toc a:hover, .whhy-ep01 .ep-toc a[aria-current="location"] {
+      border-color: var(--ep-blue);
+      background: var(--ep-pale);
+      color: var(--ep-blue);
+    }
+    .whhy-ep01 .ep-toc a span { font-variant-numeric: tabular-nums; }
+    .whhy-ep01 .ep-section {
+      margin-top: clamp(34px, 5vw, 54px);
+      padding-top: clamp(22px, 4vw, 32px);
+      border-top: 1px solid var(--ep-line);
+      color: var(--ep-body);
+      font-size: 1.0625rem;
+      line-height: 1.85;
+    }
+    .whhy-ep01 .ep-section h2 {
+      margin: 0 0 20px;
+      color: var(--ep-ink);
+      font-size: clamp(1.375rem, 2.7vw, 1.75rem);
+      line-height: 1.4;
+      letter-spacing: -.036em;
+    }
+    .whhy-ep01 .ep-section h2 span, .whhy-ep01 .ep-section li::marker { color: var(--ep-blue); }
+    .whhy-ep01 .ep-section p { margin: 0 0 17px; }
+    .whhy-ep01 .ep-section p:last-child { margin-bottom: 0; }
+    .whhy-ep01 .ep-section ul { margin: 0 0 21px; padding-left: 1.5em; }
+    .whhy-ep01 .ep-section li + li { margin-top: 5px; }
+    .whhy-ep01 .ep-section .ep-questions {
+      padding: 14px 16px 14px 38px;
+      border-left: 3px solid var(--ep-blue);
+      border-radius: 0 10px 10px 0;
+      background: var(--ep-pale);
+      color: var(--ep-blue);
+      font-weight: 650;
+    }
+    .whhy-ep01 .ep-section .ep-onboarding {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-auto-rows: 1fr;
+      gap: 12px;
+      padding: 0;
+      list-style: none;
+    }
+    .whhy-ep01 .ep-onboarding li {
+      display: grid;
+      grid-template-columns: 42px minmax(0, 1fr);
+      align-items: center;
+      gap: 12px;
+      margin: 0;
+      padding: 14px;
+      border: 1px solid var(--ep-line);
+      border-radius: 12px;
+      background: var(--ep-pale);
+      color: var(--ep-ink);
+      font-size: 1rem;
+      font-weight: 650;
+      line-height: 1.55;
+    }
+    .whhy-ep01 .ep-onboarding li + li { margin-top: 0; }
+    .whhy-ep01 .ep-onboarding-icon {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 9px;
+      background: #fff;
+      color: var(--ep-blue);
+    }
+    .whhy-ep01 .ep-onboarding-icon::before {
+      display: block;
+      width: 24px;
+      height: 24px;
+      content: "";
+    }
+    .whhy-ep01 .ep-onboarding-org::before {
+      background:
+        linear-gradient(currentColor, currentColor) center 3px / 7px 6px,
+        linear-gradient(currentColor, currentColor) center 9px / 2px 6px,
+        linear-gradient(currentColor, currentColor) center 13px / 16px 2px,
+        linear-gradient(currentColor, currentColor) 4px 14px / 2px 4px,
+        linear-gradient(currentColor, currentColor) 18px 14px / 2px 4px,
+        linear-gradient(currentColor, currentColor) 2px 17px / 6px 5px,
+        linear-gradient(currentColor, currentColor) 16px 17px / 6px 5px;
+      background-repeat: no-repeat;
+    }
+    .whhy-ep01 .ep-onboarding-project::before {
+      background:
+        linear-gradient(currentColor, currentColor) 4px 14px / 4px 6px,
+        linear-gradient(currentColor, currentColor) 10px 9px / 4px 11px,
+        linear-gradient(currentColor, currentColor) 16px 4px / 4px 16px;
+      background-repeat: no-repeat;
+    }
+    .whhy-ep01 .ep-onboarding-talk::before {
+      width: 19px;
+      height: 15px;
+      border: 2px solid currentColor;
+      border-radius: 6px 6px 6px 1px;
+      background:
+        radial-gradient(circle, currentColor 1px, transparent 1.5px) 2px center / 4px 4px,
+        radial-gradient(circle, currentColor 1px, transparent 1.5px) center / 4px 4px,
+        radial-gradient(circle, currentColor 1px, transparent 1.5px) right 2px center / 4px 4px;
+      background-repeat: no-repeat;
+    }
+    .whhy-ep01 .ep-onboarding-notes::before {
+      width: 16px;
+      height: 20px;
+      border: 2px solid currentColor;
+      border-radius: 3px;
+      background:
+        linear-gradient(currentColor, currentColor) center 4px / 8px 2px,
+        linear-gradient(currentColor, currentColor) center 8px / 8px 2px,
+        linear-gradient(currentColor, currentColor) center 12px / 8px 2px;
+      background-repeat: no-repeat;
+    }
+    .whhy-ep01 .ep-steps { margin-bottom: 17px; padding-left: 18px; border-left: 2px solid var(--ep-line); }
+    .whhy-ep01 .ep-steps h3 { margin: 0 0 4px; color: var(--ep-blue); font-size: 1.0625rem; }
+    .whhy-ep01 .ep-section .ep-compare {
+      padding: 0;
+      list-style: none;
+    }
+    .whhy-ep01 .ep-compare li {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: stretch;
+      gap: 10px;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+    .whhy-ep01 .ep-compare li + li { margin-top: 10px; }
+    .whhy-ep01 .ep-before, .whhy-ep01 .ep-after { display: flex; align-items: center; padding: 12px 14px; border-radius: 9px; }
+    .whhy-ep01 .ep-before { background: #f3f5f7; color: #435066; }
+    .whhy-ep01 .ep-after { background: var(--ep-pale); color: var(--ep-blue); font-weight: 650; }
+    .whhy-ep01 .ep-arrow { align-self: center; color: var(--ep-muted); }
+    .whhy-ep01 .ep-section .ep-hubs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      padding: 0;
+      list-style: none;
+    }
+    .whhy-ep01 .ep-hubs li {
+      margin: 0;
+      padding: 18px 20px;
+      border: 1px solid var(--ep-line);
+      border-radius: 12px;
+      background: var(--ep-pale);
+      font-size: 1rem;
+    }
+    .whhy-ep01 .ep-hubs li + li { margin-top: 0; }
+    .whhy-ep01 .ep-hubs strong { display: block; margin-bottom: 3px; color: var(--ep-ink); font-size: 1.25rem; }
+    .whhy-ep01 .ep-mint { color: #08766b; }
+    .whhy-ep01 .ep-purple { color: #6741b0; }
+    .whhy-ep01 .ep-key {
+      padding: clamp(16px, 3vw, 26px);
+      border-radius: 12px;
+      background: var(--ep-pale);
+      color: var(--ep-blue);
+      font-size: clamp(1.125rem, 2.4vw, 1.375rem);
+      line-height: 1.55;
+    }
+    .whhy-ep01 .ep-end { margin-top: 42px; padding-top: 24px; border-top: 1px solid var(--ep-line); }
+    .whhy-ep01 .ep-end p { margin: 0 0 16px; font-size: 1.25rem; line-height: 1.5; }
+    .whhy-ep01 .ep-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .whhy-ep01 .ep-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 8px 14px;
+      border: 1px solid var(--ep-ink);
+      border-radius: 999px;
+      background: var(--ep-ink);
+      color: #fff;
+      font-size: .9375rem;
+      font-weight: 700;
+      line-height: 1.3;
+      text-decoration: none;
+    }
+    .whhy-ep01 .ep-button.ep-outline { border-color: var(--ep-line); background: #fff; color: var(--ep-ink); }
+    .whhy-ep01 .ep-button:hover { border-color: var(--ep-blue); background: var(--ep-blue); color: #fff; }
+    .whhy-ep01 .ep-sidebar > .ep-button { width: 100%; }
+    @media (max-width: 800px) {
+      .whhy-ep01 .ep-grid { display: block; }
+      .whhy-ep01 .ep-sidebar { position: static; margin-top: 24px; padding: 14px; border: 1px solid var(--ep-line); border-radius: 12px; }
+      .whhy-ep01 .ep-toc-heading, .whhy-ep01 .ep-sidebar > .ep-button { display: none; }
+      .whhy-ep01 summary { display: list-item; padding: 5px; }
+      .whhy-ep01 .ep-toc { margin-bottom: 0; }
+    }
+    @media (max-width: 520px) {
+      .whhy-ep01 h1 { font-size: clamp(1.75rem, 7.9vw, 2.125rem); }
+      .whhy-ep01 .ep-intro, .whhy-ep01 .ep-section { font-size: 1rem; }
+      .whhy-ep01 .ep-compare li, .whhy-ep01 .ep-section .ep-hubs { grid-template-columns: minmax(0, 1fr); }
+      .whhy-ep01 .ep-section .ep-onboarding { grid-template-columns: minmax(0, 1fr); }
+      .whhy-ep01 .ep-compare li { gap: 4px; }
+      .whhy-ep01 .ep-arrow { justify-self: center; rotate: 90deg; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html:has(.whhy-ep01) { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body data-page="ai-newsletter">
+<header class="nav"><div class="nav-inner"><a class="brand" href="../../../index.html"><img src="../../../shared/img/logo-blue.png" alt="더와이랩"/></a>
+<button id="menuTrigger" class="menu-trigger" type="button" aria-expanded="false" aria-controls="menuOverlay"><span class="menu-lines"><span></span><span></span></span>Menu</button></div></header>
+
+<button id="menuClose" class="menu-close" type="button" aria-label="메뉴 닫기">닫기 ✕</button><aside id="menuOverlay" class="menu-overlay" aria-label="전체 메뉴"><div class="menu-inner"><div class="menu-eyebrow">THE WHHY LAB · 전체 메뉴</div><div class="menu-grid"><div class="menu-col"><h4>회사 소개</h4><a href="../../../culture/index.html">Culture</a><a href="../../../mission/index.html">Mission</a><a href="../../../media/index.html">Media</a><a href="../../../learnies/index.html">러니즈</a></div><div class="menu-col"><h4>AI HRD</h4><a href="../../../ax-programs/index.html">AX 프로그램</a><a href="../../../ai-newsletter/index.html">AI 뉴스레터</a><a href="../../../AX_Discovery/index.html">AX Discovery</a><a href="https://www.thewhhylab.ai.kr/AX_Discovery/" target="_blank" rel="noopener">AX 전략기획 전문가 2급 자격증 과정<span class="ext">↗</span></a><a href="../../../ai-hrd/index.html">AI HRD</a><a href="../../../ai-design-thinking/index.html">AI 디자인씽킹</a><a href="../../../work-hack-ai/index.html">Work Hack AI</a><a href="../../../open-k/index.html">Open K</a></div><div class="menu-col"><h4>AI 진로·탐구</h4><a href="../../../ai-program/index.html">AI 교육 프로그램</a><a href="../../../school-impact-lab/index.html">스쿨임팩트랩</a><a href="../../../highfly/index.html">하이플라이</a><a href="../../../ai-starter-lab/index.html">AI스타터랩</a><a href="../../../pathon-program/index.html">PathOn</a><a href="../../../reviews/index.html">교실 후기</a><a href="../../../whhy-explorer/index.html">탐구 위인 테스트</a></div><div class="menu-col"><h4>Library</h4><a href="../../../references/ax/index.html">AX레퍼런스</a><a href="../../../references/index.html">레퍼런스</a><a href="../../../instructors/index.html">열정강사</a><a href="../../../workshop-tools/index.html">워크숍 도구</a><a href="https://ax-insight-lab.beehiiv.com/" target="_blank" rel="noopener">AX INSIGHT LAB<span class="ext">↗</span></a><a href="https://www.instagram.com/thewhhylab_unicorn/" target="_blank" rel="noopener">Instagram<span class="ext">↗</span></a><a href="https://blog.naver.com/cstartunicorn" target="_blank" rel="noopener">Naver blog<span class="ext">↗</span></a></div><div class="menu-col"><h4>Join 더와이랩</h4><a href="../../../members-edu/index.html">교육멤버</a><a href="../../../members-seongsu/index.html">성수멤버</a></div></div><div class="menu-foot"><div class="menu-foot-left"><p>학습에서 실행까지, AI 전 과정을 연결합니다.</p><strong>지금 더와이랩과 함께 시작하세요.</strong></div><a class="menu-cta" href="../../../contact/">교육 문의 →</a><div class="menu-social"><a href="https://www.instagram.com/thewhhylab_unicorn/" target="_blank" rel="noopener">Instagram</a><a href="https://blog.naver.com/cstartunicorn" target="_blank" rel="noopener">Naver blog</a><a href="https://www.youtube.com/@cstart_thewhhylab" target="_blank" rel="noopener">YouTube</a></div></div></div></aside>
+
+<div class="nl-content">
+  <main class="whhy-ep01">
+    <article class="ep-grid" aria-labelledby="ep-title">
+      <div class="ep-lead">
+        <p class="ep-series">
+          <span>AX하는 더와이랩</span>
+          <span class="episode-badge">EP.01</span>
+        </p>
+        <h1 id="ep-title">더와이랩에서는 <span>AI도 회의를 준비합니다.</span></h1>
+        <p class="ep-intro">AI와 함께 회의하고, 그 경험을 조직의 지능으로 쌓아가는 더와이랩의 이야기를 소개합니다.</p>
+        <figure class="ep-demo" id="demo" tabindex="-1" aria-label="AI 협업 회의 데모영상">
+          <video controls playsinline preload="metadata" aria-label="AI 협업 회의 데모영상" aria-describedby="ep-demo-note">
+            <source src="video/ai-meeting-demo.mp4" type="video/mp4">
+            <a href="video/ai-meeting-demo.mp4">AI 협업 회의 데모영상 파일 열기</a>
+          </video>
+          <figcaption id="ep-demo-note"><em>본 영상은 더와이랩의 업무 방식을 바탕으로 가상의 상황과 데이터를 사용하여 재연한 데모입니다.</em></figcaption>
+        </figure>
+      </div>
+
+      <aside class="ep-sidebar">
+        <p class="ep-toc-heading" aria-hidden="true">목차</p>
+        <details class="ep-toc-panel" open>
+          <summary>목차</summary>
+          <nav class="ep-toc" aria-label="아티클 목차">
+            <ol>
+              <li><a href="#section-01"><span>01</span> 기존 회의 문화</a></li>
+              <li><a href="#section-02"><span>02</span> 도입 계기</a></li>
+              <li><a href="#section-03"><span>03</span> AI 온보딩</a></li>
+              <li><a href="#section-04"><span>04</span> AI 회의 방식</a></li>
+              <li><a href="#section-05"><span>05</span> 조직문화 변화</a></li>
+              <li><a href="#section-06"><span>06</span> 지식 자산화</a></li>
+              <li><a href="#section-07"><span>07</span> 앞으로의 방향</a></li>
+            </ol>
+          </nav>
+        </details>
+        <a class="ep-button" href="https://www.thewhhylab.com/contact/">AX 교육 문의</a>
+      </aside>
+
+      <div class="ep-content">
+        <section class="ep-section" id="section-01" aria-labelledby="heading-01" tabindex="-1">
+          <h2 id="heading-01"><span>01.</span> 우리도 평범한 회의를 했습니다.</h2>
+          <p>우리의 회의 방식도 다른 기업들과 크게 다르지 않았습니다.</p>
+          <p>리더가 회의를 주도하고 퍼실리테이션을 하면서, 별도의 회의록 담당자가 논의 내용을 정리했습니다.</p>
+          <p>회의록 담당자가 바뀌면 작성 방식도, 회의록을 저장하는 곳도 달라졌습니다. 이전에 어떤 논의를 했는지 확인하려면 여러 자료를 찾아봐야 했고, 회의에 참석하지 않은 구성원이 의사결정의 맥락을 파악하기도 쉽지 않았습니다.</p>
+          <p>많은 회의를 했지만, 그 과정에서 얻은 경험과 지식이 조직의 공통 자산으로 충분히 활용되지는 못했습니다.</p>
+        </section>
+
+        <section class="ep-section" id="section-02" aria-labelledby="heading-02" tabindex="-1">
+          <h2 id="heading-02"><span>02.</span> 회의록 자동화가 아닌, 회의 방식의 변화를 고민했습니다.</h2>
+          <p>처음에는 AI에게 회의록 작성을 맡기는 것부터 생각했습니다.</p>
+          <p>하지만 고민할수록 더 근본적인 질문이 생겼습니다.</p>
+          <ul class="ep-questions">
+            <li>AI가 회의 전에 프로젝트 현황을 파악할 수 있다면?</li>
+            <li>회의 중 AI에게도 의견을 물어볼 수 있다면?</li>
+            <li>오늘의 논의와 결정이 내일의 업무에 바로 활용된다면?</li>
+          </ul>
+          <p>단순히 회의록 작성 시간을 줄이는 것을 넘어, AI를 회의에 참여하는 새로운 구성원으로 활용하기로 했습니다.</p>
+        </section>
+
+        <section class="ep-section" id="section-03" aria-labelledby="heading-03" tabindex="-1">
+          <h2 id="heading-03"><span>03.</span> AI에게도 온보딩이 필요했습니다.</h2>
+          <p>신입 직원에게 회사와 업무를 알려주듯, AI에게도 더와이랩을 먼저 알려주었습니다.</p>
+          <ul class="ep-onboarding" role="list">
+            <li><span class="ep-onboarding-icon ep-onboarding-org" aria-hidden="true"></span>더와이랩의 조직도와 구성원별 역할</li>
+            <li><span class="ep-onboarding-icon ep-onboarding-project" aria-hidden="true"></span>회사의 사업 방향과 주요 프로젝트</li>
+            <li><span class="ep-onboarding-icon ep-onboarding-talk" aria-hidden="true"></span>더와이랩의 회의 방식과 업무문화</li>
+            <li><span class="ep-onboarding-icon ep-onboarding-notes" aria-hidden="true"></span>미팅 퍼실리테이터의 역할과 회의록 작성 기준</li>
+          </ul>
+          <p>우리만의 업무 방식과 기준을 AI가 참고할 수 있도록 구성했습니다.</p>
+          <p>범용 AI가 아닌, 더와이랩의 업무 맥락을 이해하는 AI 미팅 퍼실리테이터를 만들기 위한 과정이었습니다.</p>
+        </section>
+
+        <section class="ep-section" id="section-04" aria-labelledby="heading-04" tabindex="-1">
+          <h2 id="heading-04"><span>04.</span> 지금 더와이랩은 이렇게 회의합니다.</h2>
+          <div class="ep-steps">
+            <h3>회의 전</h3>
+            <p>AI는 조직지능허브에 접속해 프로젝트 현황과 이전 회의록, 의사결정 히스토리를 파악합니다. 사람뿐 아니라 AI도 회의를 준비합니다.</p>
+            <h3>회의 중</h3>
+            <p>구성원들과 AI가 함께 논의합니다. 필요한 순간에 AI에게 의견을 묻거나 대안을 요청합니다. 물론 최종 판단과 의사결정은 사람이 합니다.</p>
+            <h3>회의 후</h3>
+            <p>AI는 더와이랩의 회의록 작성 스킬(SKILL.md)을 기반으로 논의 내용과 결정 사항, 담당자별 실행 과제를 정리해 조직지능허브에 등록합니다.</p>
+          </div>
+          <p>새로운 회의 운영 기준이 생기면 미팅 스킬에 반영하고, 깃허브를 통해 변경 이력을 관리합니다.</p>
+        </section>
+
+        <section class="ep-section" id="section-05" aria-labelledby="heading-05" tabindex="-1">
+          <h2 id="heading-05"><span>05.</span> 회의 방식이 바뀌면서 조직문화도 달라지고 있습니다.</h2>
+          <p>처음부터 모든 구성원이 AI에 익숙하거나 변화에 적극적이었던 것은 아닙니다.</p>
+          <p>AI 활용 역량과 개발 관련 지식을 가장 많이 갖춘 구성원이 주도적으로 업무 환경을 구축했고, 다른 구성원들은 새로운 환경에서 직접 일하며 변화에 적응하기 시작했습니다.</p>
+          <p>회의문화에도 조금씩 변화가 생기고 있습니다.</p>
+          <ul class="ep-compare" role="list">
+            <li><span class="ep-before">누군가는 기록에 몰두하던 회의</span> <span class="ep-arrow">→</span> <span class="ep-after">참여자 모두가 논의의 본질에 집중하는 회의</span></li>
+            <li><span class="ep-before">리더가 진행과 논의를 모두 이끌던 회의</span> <span class="ep-arrow">→</span> <span class="ep-after"><span>AI가 진행을 지원하고,<br>리더도 논의와 의사결정에 집중하는 회의</span></span></li>
+            <li><span class="ep-before">참석자의 기억에 의존하던 회의</span> <span class="ep-arrow">→</span> <span class="ep-after">조직에 축적된 지식을 활용하는 회의</span></li>
+          </ul>
+          <p>모든 구성원이 똑같은 AI 역량을 갖출 필요는 없었습니다.</p>
+          <p>각자의 강점을 발휘하면서 함께 AI를 활용할 수 있는 업무 환경을 만드는 것이 더 중요했습니다.</p>
+          <p>AI가 새로운 도구를 넘어 함께 일하는 동료로 자연스럽게 받아들여지기 시작한 것도 의미 있는 변화입니다.</p>
+        </section>
+
+        <section class="ep-section" id="section-06" aria-labelledby="heading-06" tabindex="-1">
+          <h2 id="heading-06"><span>06.</span> 회의록은 조직의 지식으로 남습니다.</h2>
+          <p>이제 회의록은 단순히 보관하는 기록물이 아닙니다.</p>
+          <p>다른 구성원이 업무를 이어받거나 새로운 제안서를 작성할 때, AI는 축적된 회의록과 업무 스킬을 참고해 업무를 지원합니다.</p>
+          <ul class="ep-hubs" role="list">
+            <li><strong><span class="ep-mint">조직지능</span>허브:</strong> 우리가 무엇을 논의했고, 왜 그렇게 결정했는지 축적</li>
+            <li><strong><span class="ep-purple">깃</span>허브:</strong> 우리가 어떤 기준과 방법으로 일하는지 축적</li>
+          </ul>
+          <p>회의에서 얻은 지식과 업무 노하우를 사람과 AI가 함께 활용하는 조직의 자산으로 만들어가고 있습니다.</p>
+        </section>
+
+        <section class="ep-section" id="section-07" aria-labelledby="heading-07" tabindex="-1">
+          <h2 id="heading-07"><span>07.</span> 더와이랩도 여전히 AX 전환 중입니다.</h2>
+          <p>모든 업무가 완벽하게 자동화 되거나 조직지능화 된 것은 아닙니다.<br>여전히 시행착오를 겪고 있으며, 더 나은 업무 방식을 고민하고 있습니다.</p>
+          <p>하지만 우리가 지향하는 방향은 분명합니다.</p>
+          <p class="ep-key"><strong>개인이 똑똑해지는 것을 넘어, 함께 일할수록 똑똑해지는 조직을 만드는 것!</strong></p>
+          <p>더와이랩은 AX를 교육하기 전에, 스스로 AX를 실천하고 있습니다.</p>
+          <p>앞으로도 더와이랩이 일하는 방식과 변화의 과정을 하나씩 공개하겠습니다.</p>
+        </section>
+
+        <div class="ep-end">
+          <p><strong>AX하는 더와이랩, 직접 확인해 보세요.</strong></p>
+          <div class="ep-actions">
+            <a class="ep-button ep-outline" href="#demo">AI 협업 회의 데모영상</a>
+            <a class="ep-button" href="https://www.thewhhylab.com/contact/">교육 문의하기</a>
+            <a class="ep-button ep-outline" href="../../index.html">기존 뉴스레터로 돌아가기</a>
+          </div>
+        </div>
+      </div>
+    </article>
+    <script>
+      (() => {
+        const page = document.currentScript.closest(".whhy-ep01");
+        const panel = page.querySelector(".ep-toc-panel");
+        const links = [...panel.querySelectorAll("a")];
+        const chapters = [...page.querySelectorAll(".ep-section")];
+        const compact = window.matchMedia("(max-width: 800px)");
+        let currentLink;
+        let frame;
+
+        function updateCurrentChapter() {
+          frame = undefined;
+          const readingLine = Math.min(180, window.innerHeight * 0.35);
+          const lastPassed = chapters.findLastIndex(chapter => chapter.getBoundingClientRect().top <= readingLine);
+          const next = links[lastPassed];
+          if (next === currentLink) return;
+          currentLink?.removeAttribute("aria-current");
+          next?.setAttribute("aria-current", "location");
+          currentLink = next;
+        }
+
+        function scheduleUpdate() {
+          frame ??= window.requestAnimationFrame(updateCurrentChapter);
+        }
+
+        function syncLayout() {
+          panel.open = !compact.matches;
+          scheduleUpdate();
+        }
+
+        links.forEach(link => link.addEventListener("click", () => {
+          if (compact.matches) panel.open = false;
+          scheduleUpdate();
+        }));
+        compact.addEventListener("change", syncLayout);
+        window.addEventListener("scroll", scheduleUpdate, { passive: true });
+        window.addEventListener("resize", scheduleUpdate);
+        window.addEventListener("hashchange", scheduleUpdate);
+        syncLayout();
+      })();
+    </script>
+  </main>
+</div>
+<footer class="site-foot">
+<div class="foot-hero"><h2>학습에서 실행까지<br/>AI 활용의 전 과정을 연결합니다.</h2>
+<div class="right"><p>기업 교육부터 학생 진로·탐구까지,<br/>사람 중심 AI 교육의 표준을 만듭니다.</p>
+<a class="btn" style="background:#fff;color:#0a0b0d;" href="../../../contact/">교육 문의 <span class="arr">→</span></a></div></div>
+<div class="foot">
+<div><div class="foot-brand"><img src="../../../shared/img/logo-blue.png" alt="더와이랩" /></div>
+<p>THE WHHY LAB, 사람 중심 AI 교육 기업.</p>
+<address class="foot-biz">
+<span>주식회사 더와이랩 (The Whhy Lab Inc.) · 대표 김홍태</span>
+<span>사업자등록번호 446-87-00395</span>
+<span>서울특별시 성동구 성수일로99, 서울숲AK밸리 1510호</span>
+<span>T. <a href="tel:0224683555">02-468-3555</a> · E. <a href="mailto:master@thewhhylab.com">master@thewhhylab.com</a></span>
+</address>
+</div>
+<div><h5>회사 소개</h5><ul><li><a href="../../../culture/index.html">Culture</a></li><li><a href="../../../mission/index.html">Mission</a></li><li><a href="../../../media/index.html">Media</a></li><li><a href="../../../learnies/index.html">러니즈</a></li></ul></div>
+<div><h5>프로그램</h5><ul><li><a href="../../../ai-hrd/index.html">AI HRD</a></li><li><a href="../../../ai-program/index.html">AI 교육 프로그램</a></li><li><a href="../../../ai-starter-lab/index.html">AI스타터랩</a></li><li><a href="../../../ax-programs/index.html">AX 프로그램</a></li><li><a href="../../../ax-programs/AX_Alignment/index.html">AX Alignment</a></li><li><a href="../../../AX_Discovery/index.html">AX Discovery</a></li><li><a href="https://www.thewhhylab.ai.kr/AX_Discovery/" target="_blank" rel="noopener">AX 전략기획 전문가 2급 자격증 과정</a></li></ul></div>
+<div><h5>Connect</h5><ul><li><a href="https://ax-insight-lab.beehiiv.com/" target="_blank" rel="noopener">AX INSIGHT LAB</a></li><li><a href="https://www.instagram.com/thewhhylab_unicorn/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://blog.naver.com/cstartunicorn" target="_blank" rel="noopener">Naver blog</a></li><li><a href="https://www.youtube.com/@cstart_thewhhylab" target="_blank" rel="noopener">YouTube</a></li><li><a href="../../../members-edu/index.html">교육멤버</a></li></ul></div></div>
+<div class="copyright"><span>© 2016—2026 THE WHHY LAB</span><span>www.thewhhylab.com · 02-468-3555 · master@thewhhylab.com</span></div></footer>
+
+<script src="../../../shared/js/site.js" defer></script>
+</body>
+</html>
