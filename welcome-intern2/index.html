@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>더와이랩 AX 인턴십 초대 레터</title>
+<meta name="claude:search" content="더와이랩 대표이사가 미래의 AX 전문가에게 보내는 AX 인턴십 초대 레터. 회사 로고로 시작해 대표이사 손글씨 서명으로 끝나는 한 장짜리 웹 레터로, 흰 바탕에 회색 둥근 상자를 쓴 차분한 iOS 느낌이다. 차례를 눌러 회사의 AX 도전, 인턴십에서 할 경험, 성장 방향, 함께 만드는 조직 이야기로 옮겨 가며 읽는다. CEO 레터, 인턴십 초대장, 채용 안내 편지.">
+<meta name="description" content="AX 시대를 맞아 더와이랩이 어떤 미래를 준비하고 있는지, 그리고 그 과정에서 왜 함께하고 싶은지 이야기 드립니다.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="더와이랩">
+<meta property="og:title" content="더와이랩의 새로운 AX여정에 미래의 AX전문가를 초대합니다.">
+<meta property="og:description" content="AX 시대를 맞아 더와이랩이 어떤 미래를 준비하고 있는지, 그리고 그 과정에서 왜 함께하고 싶은지 이야기 드립니다.">
+<!-- 홈페이지 업로드 후 카카오톡 미리보기 이미지를 쓰려면 아래 주소를 바꾸고 주석을 해제하세요 (권장 1200×630)
+<meta property="og:image" content="https://www.thewhhylab.com/업로드경로/og.png">
+-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+/* 웹캔버스(thewhhylab.com/axd) 12/23 iOS 다듬기 기준 : 흰 바탕, 회색 묶음 상자 안 흰 카드, 파란 #0969da, 구역 제목 위 주황 선 */
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#000);
+--grp:light-dark(#f2f2f7,#1c1c1e);
+--card:light-dark(#fff,#2c2c2e);
+--ink:light-dark(#1f2328,#f5f5f7);
+--ink2:light-dark(#31363c,#d1d1d6);
+--muted:light-dark(#6c6c70,#98989d);
+--sep:light-dark(rgba(60,60,67,.16),rgba(84,84,88,.55));
+--fill:light-dark(rgba(118,118,128,.12),rgba(118,118,128,.24));
+--blue:light-dark(#0969da,#4493f8);
+--orange:#fd8c73}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink2);font:400 17px/1.8 "Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+p+p{margin-top:1em}
+strong{color:var(--ink);font-weight:700}
+a{color:var(--blue);text-decoration:none}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:12px}
+img{max-width:100%;display:block}
+
+
+main{max-width:760px;margin:0 auto;padding:0 20px}
+
+/* 첫 화면 : 편지 머리(로고) → 제목 → 가는 선 → 인사 */
+.hero{padding:clamp(40px,7vw,72px) 0 0}
+.logo{display:inline-block}
+.logo img{width:clamp(136px,18vw,164px);height:auto}
+h1{margin-top:clamp(44px,7vw,72px);font-size:clamp(32px,5.4vw,46px);line-height:1.3;font-weight:750;letter-spacing:-.04em}
+.hello{margin-top:clamp(32px,5vw,44px);padding-top:clamp(26px,4vw,34px);border-top:1px solid var(--ink);font-size:18px}
+.hello p:first-child{color:var(--ink);font-weight:600;font-size:clamp(19px,2.2vw,21px)}
+
+/* 묶음 상자(회색) 안 흰 카드 */
+.box{background:var(--grp);border-radius:18px;padding:8px}
+.box>.in{background:var(--card);border-radius:12px;padding:20px 22px}
+.box>.head{padding:18px 16px 16px;font-size:clamp(20px,2.6vw,23px);line-height:1.55;letter-spacing:-.025em;color:var(--ink);font-weight:500}
+
+/* 차례 : iOS 설정 목록 */
+.toc{margin-top:40px}
+.cap{font-size:13px;color:var(--muted);font-weight:600;padding:0 16px 8px}
+.toc ul{list-style:none;margin:0;padding:0;background:var(--grp);border-radius:14px;overflow:hidden}
+.toc li+li a{background-image:linear-gradient(var(--sep),var(--sep));background-size:calc(100% - 16px) 1px;background-position:right top;background-repeat:no-repeat}
+.toc a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:12px 16px;color:var(--ink);font-size:16px;line-height:1.45;font-weight:500}
+.toc a:hover{background-color:var(--fill)}
+.toc a:active{opacity:.7}
+.toc a::after{content:"";flex:none;width:8px;height:8px;border:solid var(--muted);border-width:2px 2px 0 0;transform:rotate(45deg);opacity:.7}
+
+/* 구역 : 제목 위 주황 선 + 30px (웹캔버스 실습 구획과 같음) */
+section{margin-top:72px}
+h2{border-top:2px solid var(--orange);padding-top:30px;margin-bottom:24px;font-size:clamp(25px,3.6vw,30px);line-height:1.38;font-weight:750;letter-spacing:-.035em}
+section>.box,section>.link,section>.mentor{margin-block:28px}
+section>.box+.box{margin-top:12px}
+
+/* 링크 줄 : 아이콘 칸 + 제목 + 주소 + 화살표 */
+.link{display:flex;align-items:center;gap:14px;min-height:60px;padding:12px 16px;border-radius:14px;background:var(--grp);color:var(--ink);transition:background-color .15s}
+.box .link{background:var(--card);margin-top:8px}
+.link:hover{background-color:var(--fill)}
+.box .link:hover{background-color:var(--grp)}
+.link:active{opacity:.7}
+.link .ic{flex:none;width:32px;height:32px;border-radius:8px;background:var(--blue);display:grid;place-items:center}
+.link .ic svg{width:18px;height:18px;stroke:#fff}
+.link .t{flex:1;line-height:1.4}
+.link .t b{display:block;font-size:16px;font-weight:600}
+.link .t small{display:block;font-size:13px;color:var(--muted)}
+.link .go{flex:none;width:16px;height:16px;stroke:var(--muted)}
+
+/* 경험 네 가지 : 회색 판 위 흰 카드, 번호는 웹캔버스 우선순위 목록의 파란 동그라미 */
+.four{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.four .in{padding:22px}
+.n{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-size:15px;font-weight:700;margin-bottom:14px}
+h3{font-size:19px;line-height:1.45;font-weight:700;letter-spacing:-.025em;margin-bottom:8px}
+.four p{font-size:16px;line-height:1.75}
+@media(min-width:640px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* 멘토링 : 파란 띠 대신 회색 상자 + 큰 글자 */
+.mentor{background:var(--grp);border-radius:18px;padding:clamp(24px,4vw,36px)}
+.mentor p{font-size:clamp(22px,3.3vw,28px);line-height:1.55;letter-spacing:-.035em;color:var(--muted);font-weight:500;text-wrap:pretty}
+.mentor strong{font-weight:700}
+.mentor .link{background:var(--card);margin-top:24px}
+.mentor .link:hover{background-color:var(--fill)}
+
+.lead{font-size:clamp(20px,2.6vw,23px);line-height:1.6;letter-spacing:-.025em;color:var(--ink);font-weight:500;margin-bottom:24px}
+
+/* 맺음 : 가는 선 + 대표님 서명(홈페이지 CEO 서명과 같은 파일, 같은 기울기) */
+.close{margin-top:88px;padding-top:clamp(36px,5vw,48px);border-top:1px solid var(--ink)}
+.close p{font-size:clamp(18px,2.3vw,20px);line-height:1.8;color:var(--ink)}
+.sign{margin-top:clamp(44px,7vw,64px);display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.sign b{color:var(--ink);font-size:clamp(18px,2.2vw,20px);font-weight:700}
+.sign img{height:clamp(56px,8vw,76px);width:auto;transform:rotate(-3deg);opacity:.92}
+:root[data-theme=dark] .sign img{filter:invert(1)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sign img{filter:invert(1)}}
+footer{padding:64px 20px 56px;text-align:center;color:var(--muted);font-size:13px}
+
+@media(max-width:480px){
+body{font-size:16.5px}
+.box>.in,.four .in{padding:18px}
+.box>.head{padding:16px 12px 14px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<main>
+<div class="hero">
+<a class="logo" href="https://www.thewhhylab.com/" target="_blank" rel="noopener"><img src="img/logo.png" alt="THE WHHY LAB 더와이랩" width="640" height="128"></a>
+<h1>더와이랩의 새로운 AX여정에 미래의 AX전문가를 초대합니다.</h1>
+<div class="hello">
+<p>안녕하세요. 더와이랩 대표이사, 김홍태입니다.</p>
+<p>AX 시대를 맞아 더와이랩이 어떤 미래를 준비하고 있는지, 그리고 그 과정에서 왜 함께하고 싶은지 이야기 드립니다.</p>
+</div>
+<nav class="toc" aria-label="차례">
+<div class="cap">차례</div>
+<ul>
+<li><a href="#challenge">더와이랩은 지금 새로운 AX 도전을 하고 있습니다</a></li>
+<li><a href="#experience">더와이랩에서 경험했으면 하는 것</a></li>
+<li><a href="#growth">당신의 성장 방향을 함께 고민하고 싶습니다</a></li>
+<li><a href="#together">완성된 조직이 아닌, 함께 만들어 가는 조직</a></li>
+</ul>
+</nav>
+</div>
+
+<section id="challenge">
+<h2>더와이랩은 지금 새로운 AX 도전을 하고 있습니다.</h2>
+<p>더와이랩은 그동안 기업과 개인의 성장과 변화를 지원해 온 HRD 전문기업이었습니다.</p>
+<a class="link" href="https://www.thewhhylab.com/mission/index.html" target="_blank" rel="noopener">
+<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+<span class="t"><b>더와이랩의 발자취</b><small>thewhhylab.com</small></span>
+<svg class="go" viewBox="0 0 16 16" fill="none" stroke-width="2" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg>
+</a>
+<p>이제는 그동안 축적해 온 경험과 역량을 기반으로 기업과 조직의 AI 전환(AX, AI Transformation)을 이끄는 전문기업으로 진화하고 있습니다.</p>
+
+<div class="box">
+<p class="head"><strong>더와이랩 스스로 AI Native 조직이 되는 것</strong>입니다.</p>
+<div class="in">
+<p>저는 고객에게 AX를 이야기하기 전에 우리부터 변화해야 한다고 생각합니다. 직접 경험하지 않은 변화를 고객에게 제안할 수는 없기 때문입니다.</p>
+<p>이를 위해 더와이랩은 지금 사람과 AI가 협업하는 업무 프로세스를 재설계하고, 구성원 개개인의 경험과 노하우를 조직지능으로 자산화하고 있습니다. 업무별 AI 에이전트와 공통 AI 스킬을 개발하고, 영업·마케팅·교육 운영 등 실제 업무 전반에 AI를 적용하고 있습니다.</p>
+<p>단순히 AI를 잘 활용하는 구성원이 많은 기업이 아니라, 조직 전체가 AI와 함께 일하며 성장하는 기업을 만들어 가고 있습니다.</p>
+</div>
+</div>
+
+<div class="box">
+<p class="head"><strong>우리의 AX 경험을 고객의 변화와 새로운 비즈니스로 연결하는 것</strong>이 2027년의 목표입니다.</p>
+<div class="in">
+<p>기업의 AX 전략 수립과 실행을 지원하는 AX Discovery, 팀 단위의 업무 재설계와 조직지능 구축을 지원하는 팀 AI 워크숍, 조직 진단도구, 기업 맞춤형 AX 교육 및 컨설팅, 업무용 AI 솔루션 등 다양한 사업을 개발하고 있습니다.</p>
+<p>또한 AX INSIGHT LAB을 통해 국내외 AX 사례와 인사이트를 발굴하고 공유하며, 더와이랩만의 전문성과 지식자산을 축적하고 있습니다.</p>
+<p>우리가 직접 실험하고 검증한 경험을 고객에게 전달하고, 그것이 고객의 실질적인 변화와 성과로 이어지는 것. 이것이 더와이랩이 추구하는 AX 사업의 방향입니다.</p>
+</div>
+<a class="link" href="https://www.thewhhylab.com/ai-newsletter/index.html" target="_blank" rel="noopener">
+<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3Z"/></svg></span>
+<span class="t"><b>AX 인사이트 살펴보기</b><small>AX INSIGHT LAB</small></span>
+<svg class="go" viewBox="0 0 16 16" fill="none" stroke-width="2" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg>
+</a>
+</div>
+</section>
+
+<section id="experience">
+<h2>더와이랩에서 경험했으면 하는 것</h2>
+<p>저는 이번 AX 인턴십이 단순히 포트폴리오에 경력 한 줄을 추가하는 경험으로 끝나지 않았으면 합니다.</p>
+<p>AI를 아는 것과 그 기술을 활용해 실제 문제를 해결하고 비즈니스 가치를 만들어 내는 것은 다른 차원의 역량이라고 생각합니다.</p>
+<p>더와이랩에서 함께한다면 다음과 같은 경험을 할 수 있을 것입니다.</p>
+<div class="box four">
+<div class="in"><span class="n" aria-hidden="true">1</span><h3>기업의 실제 업무를 변화시키는 경험</h3><p>더와이랩 기존 업무를 분석하고 개선 과제를 발굴하여 사람과 AI가 협업하는 새로운 업무 프로세스를 설계하는 경험입니다.</p></div>
+<div class="in"><span class="n" aria-hidden="true">2</span><h3>아이디어를 실제 솔루션으로 구현하는 경험</h3><p>바이브 코딩, AI 에이전트, API 연동 등을 활용하여 더와이랩과 함께 기획한 아이디어를 실제 고객과 더와이랩 내부 구성원이 사용할 수 있는 결과물로 만들어 보는 경험입니다.</p></div>
+<div class="in"><span class="n" aria-hidden="true">3</span><h3>개인의 지식을 조직의 경쟁력으로 전환하는 경험</h3><p>구성원들의 업무지식과 경험, 판단 기준을 발굴하고 이를 조직 전체가 활용할 수 있는 지식과 AI 스킬로 자산화하는 경험입니다.</p></div>
+<div class="in"><span class="n" aria-hidden="true">4</span><h3>기술을 비즈니스로 연결하는 경험</h3><p>고객의 니즈를 발견하고 교육·컨설팅 프로그램과 새로운 서비스를 기획하며, 마케팅과 고객 반응 검증을 통해 기술이 어떻게 비즈니스 성과로 이어지는지 경험하는 것입니다.</p></div>
+</div>
+<p>이러한 과정에서 성공적인 결과뿐만 아니라 예상하지 못했던 문제와 시행착오도 마주하게 될 것입니다.</p>
+<p>저는 그 과정 자체가 앞으로의 커리어에 중요한 자산이 될 것이라고 생각합니다.</p>
+</section>
+
+<section id="growth">
+<h2>당신의 성장 방향을 함께 고민하고 싶습니다.</h2>
+<p>만약 더와이랩과 함께하게 된다면, 가장 먼저 어떤 AX인재로 성장하고 싶은지 이야기해 보고 싶습니다.</p>
+<p>어떤 분야에 관심이 있는지, 어떤 역량을 갖추고 싶은지, 앞으로 어떤 일을 하고 싶은지 듣고 싶습니다.</p>
+<p>아직 구체적인 커리어 목표가 정해지지 않았더라도 괜찮습니다. 다양한 경험을 통해 자신에게 맞는 방향을 발견하는 것 역시 인턴십의 중요한 의미라고 생각합니다.</p>
+<p>커리어 목표, 그리고 더와이랩이 추진하는 사업 방향 사이에서 <strong>서로의 성장에 도움이 되는 교집합을 찾아 과제와 프로젝트를 배정하고자 합니다.</strong></p>
+<p>회사에 필요한 일만 맡기는 것이 아니라, 그 일을 수행하는 과정에서 무엇을 배우고 어떤 역량을 갖추게 될 것인지 함께 고민하겠습니다.</p>
+
+<div class="mentor">
+<p>그리고 <strong>대표이사인 제가 직접 멘토링하며 당신의 프로젝트 수행과 성장 과정을 챙기고자 합니다.</strong></p>
+<a class="link" href="https://www.ajunews.com/view/20260828144741038" target="_blank" rel="noopener">
+<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4Z"/><path d="M9 9h6M9 13h6"/></svg></span>
+<span class="t"><b>김홍태 대표이사 인터뷰 읽기</b><small>아주경제</small></span>
+<svg class="go" viewBox="0 0 16 16" fill="none" stroke-width="2" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg>
+</a>
+</div>
+
+<p>업무에 대한 피드백은 물론, AI 시대의 기술과 시장 변화, 비즈니스 관점에서 문제를 바라보는 방법, 앞으로의 커리어 방향에 대해서도 함께 이야기하고 싶습니다.</p>
+<p>저 역시 AI 시대에 기업을 어떻게 운영하고 새로운 사업을 만들어 가야 하는지 끊임없이 고민하고 실험하고 있습니다. 제가 가진 경험과 고민을 나누고, 당신의 새로운 시각과 아이디어에서도 배우고 싶습니다.</p>
+</section>
+
+<section id="together">
+<h2>완성된 조직이 아닌, 함께 만들어 가는 조직</h2>
+<p class="lead"><strong>이미 완성된 AI Native 조직에 합류하는 것이 아니라, AI Native 조직이 만들어지는 과정에 직접 참여하는 경험.</strong></p>
+<p>더와이랩은 아직 우리가 지향하는 AI Native 조직의 완성된 모습을 갖추고 있지 않습니다.</p>
+<p>지금도 새로운 방법을 실험하고, 시행착오를 겪으며, 더 나은 일하는 방식을 찾아가고 있습니다.</p>
+<p>그렇기에 오히려 지금 함께하는 것이 더 의미 있는 경험이 될 수 있다고 생각합니다.</p>
+<p>저는 모든 것을 알고 있는 사람보다 새로운 것을 배우는 데 즐거움을 느끼는 사람, 주어진 업무를 수행하는 것을 넘어 스스로 문제를 발견하는 사람, 자신의 아이디어를 실제 결과물로 만들어 보고 싶은 사람과 함께하고 싶습니다.</p>
+<p>앞으로 어떤 조직에서 일하든, 혹은 스스로 새로운 비즈니스를 시작하든, AI를 활용해 문제를 해결하고 가치를 만들어 내는 역량은 당신에게 중요한 경쟁력이 될 것입니다.</p>
+</section>
+
+<div class="close">
+<p>더와이랩에서 보낸 시간이 훗날 자신의 성장 과정에서 의미 있는 전환점이었다고 기억될 수 있으면 좋겠습니다.</p>
+<p>더와이랩의 새로운 도전이 새로운 가능성을 발견하는 기회가 되기를 바랍니다.</p>
+<div class="sign"><b>더와이랩 대표이사 드림</b><img src="img/signature.png" alt="김홍태 대표이사 서명" width="600" height="208"></div>
+</div>
+</main>
+
+<footer>© THE WHHY LAB</footer>
+</body>
+</html>
